@@ -3,9 +3,9 @@
 # 🎄 HAMA UNIVERSAL v4.0
 **Anodized Cross-Brush Dark UI • Client-Side Utility & Music Hub for Roblox**
 
-[https://img.shields.io/badge/Version-4.0-1a1c20?style=for-the-badge&labelColor=0d0e11&color=e5e7eb]
-[https://img.shields.io/badge/Language-Luau-1a1c20?style=for-the-badge&labelColor=0d0e11&color=e5e7eb]
-[https://img.shields.io/badge/Platform-PC%20%26%20Mobile-1a1c20?style=for-the-badge&labelColor=0d0e11&color=e5e7eb]
+<img src="https://img.shields.io/badge/Version-4.0-1a1c20?style=for-the-badge&labelColor=0d0e11&color=e5e7eb" alt="Version" />
+<img src="https://img.shields.io/badge/Language-Luau-1a1c20?style=for-the-badge&labelColor=0d0e11&color=e5e7eb" alt="Language" />
+<img src="https://img.shields.io/badge/Platform-PC%20%26%20Mobile-1a1c20?style=for-the-badge&labelColor=0d0e11&color=e5e7eb" alt="Platform" />
 
 *Ringan, responsif, dan dibalut tampilan obsidian dark satin dengan kontras tinggi.*
 
@@ -15,13 +15,20 @@
 
 ## 📸 Preview
 
-<div align="center">
-
-| 🎵 HAMA Music (Player • Playlist • Equalizer) | 🕊️ Fly & Mobile Shortcut |
-| :---: | :---: |
-| [https://raw.githubusercontent.com/dafaremixeruhuy-ctr/HAMAhutan/main/Hama%20music.jpg] | [https://raw.githubusercontent.com/dafaremixeruhuy-ctr/HAMAhutan/main/Hama%20Fly.jpg] |
-
-</div>
+<table>
+  <tr>
+    <th align="center">🎵 HAMA Music (Player • Playlist • Equalizer)</th>
+    <th align="center">🕊️ Fly & Mobile Shortcut</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/dafaremixeruhuy-ctr/HAMAhutan/main/Hama%20music.jpg" width="460" alt="HAMA Music Preview" />
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/dafaremixeruhuy-ctr/HAMAhutan/main/Hama%20Fly.jpg" width="460" alt="Fly Tab Preview" />
+    </td>
+  </tr>
+</table>
 
 ---
 
